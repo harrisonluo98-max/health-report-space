@@ -162,9 +162,10 @@ Every card follows the currently selected day — switching dates changes the wh
 
 ### Sleep Card
 
-- Show main sleep duration, number of awakenings, and the duration of each stage: awake, REM (rapid eye movement), core sleep, and deep sleep.
-- The ring on the right shows sleep efficiency. Efficiency must keep one decimal place: 99.7 is shown as 99.7 — never round it to 100.
-- Under the duration, add a line: "7-day average X · Y minutes less (or more)". When the night is more than 15 minutes shorter than the 7-day average, add a note at the bottom of the card saying roughly how much shorter the total was; high efficiency only means almost all time in bed was spent asleep — sleeping deeply is not the same as sleeping enough. A short night must never look like a perfect score.
+- Show main sleep duration, number of awakenings, and the duration of each stage: awake, REM (rapid eye movement), core sleep, and deep sleep, with one stacked color bar split by each stage's share. Current sync provides stage total durations only, not per-segment times, so do not draw or invent an overnight stage timeline.
+- The ring on the right is an Apple-style segmented ring showing the synced watch sleep score, with the number in the center; the large headline is the score label (for example, "Moderate score"), with main sleep duration below. On days with no score, show no ring; never substitute sleep efficiency.
+- Sleep efficiency keeps one decimal place (99.7 is shown as 99.7 — never round it to 100) and appears only as small text at the card bottom; the per-item sleep-efficiency comparison stays unchanged.
+- Under the duration, add a line: "7-day average X · Y minutes less (or more)". The bottom conclusion explains the score using duration and the 7-day average, not efficiency alone; high efficiency only means almost all time in bed was spent asleep — sleeping deeply is not the same as sleeping enough.
 
 ---
 
@@ -184,6 +185,7 @@ This is the final version after several rounds of adjustments on 2026-12-05, rep
 - **In a single row:** all cups sit in one horizontal row — no wrapping, no 2×2. When there are more cups, **all cups shrink together automatically** so the row still fits on a phone; with fewer cups they return to normal size.
 - **Layout:** side by side, not stacked. Text on the left (title, today's intake, "Actual / 4,000 mL"), the full row of cups on the right; the cups are reasonably large and vertically centered in the upper half of the card, not stuck to the top.
 - **The bottom note spans the whole card:** notes like "7-day average" and "The day isn't over yet — water intake will keep rising." move to the bottom of the card, spanning its full width, with a divider line above them — don't squeeze them into the narrow left column where they wrap.
+- The conclusion describes water intake only, never an unmeasured body metric; above 4,000 mL write "X mL over target", below target write "X mL to target" (X rounded).
 - After switching dates or refreshing, each cup's water level slides smoothly to its new height.
 
 Cup fill calculation:
@@ -209,7 +211,7 @@ The conclusion should also cover: what's going well (e.g. exercise time and Acti
 
 ### Per-Item Analysis
 
-Every item needs: today's value, the difference from the 7-day average, the trend of the last week versus the week before, and a status flag (Normal or Watch), written in plain language.
+Every item needs: today's value, the difference from the 7-day average, the trend of the last week versus the week before, and a status flag (Normal or Watch), written in plain language. The dot before each item name uses that metric's own color, matching its mini chart; status is shown only by the Normal/Watch label. When today's value equals the 7-day average at display precision, write "Same as the 7-day average", never "0 lower" or "0 higher".
 
 The item list: resting heart rate, average heart rate, walking heart rate, heart rate range, heart rate variability (HRV), sleep duration, sleep efficiency, deep sleep, blood oxygen, respiratory rate, blood pressure, blood glucose, steps, Active Energy, exercise time, stand time, walking distance, VO2 max, sleep wrist temperature, workout records, water intake, caffeine.
 
@@ -315,6 +317,8 @@ Linked change to watch: once average heart rate takes blue `#0A84FF`, deep sleep
   - Key implementation point: listen for `click` / `pointerdown` and similar tap gestures to trigger playback. Don't start on swipe — swipe-to-start doesn't work in the Muse iOS in-app browser (the native scroll layer swallows the swipe gesture, so playback never triggers). This was verified three times on a real device; it's not a stale build.
   - Playback state only counts as "playing" once sound has actually started — never pretend to be playing. Don't promise sound with zero interaction.
 - After the user manually pauses or closes, don't auto-resume for the rest of that browsing session (tapping again doesn't restart it either).
+- Leave bottom padding equal to the player bar height + 16 px so the last card can scroll fully clear. The player bar auto-hides after scrolling down about 60 px and slides back on scroll up; while hidden, a small floating note button stays at the bottom-right, with a small dot while playing and no dot when paused or closed. After manual close, scrolling does not restore the bar; only tapping the note button does.
+- The player subtitle is fixed as "Light music · Calm · Sleep aid", with no dynamic suffix.
 
 ## Appearance, Titles, and Motion
 
