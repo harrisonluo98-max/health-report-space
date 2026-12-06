@@ -162,10 +162,10 @@ Every card follows the currently selected day — switching dates changes the wh
 
 ### Sleep Card
 
-- Show main sleep duration, number of awakenings, and the duration of each stage: awake, REM (rapid eye movement), core sleep, and deep sleep, with one stacked color bar split by each stage's share. Current sync provides stage total durations only, not per-segment times, so do not draw or invent an overnight stage timeline.
-- The ring on the right is an Apple-style segmented ring showing the synced watch sleep score, with the number in the center; the large headline is the score label (for example, "Moderate score"), with main sleep duration below. On days with no score, show no ring; never substitute sleep efficiency.
+- Daily sleep total = main overnight stage total + naps/unspecified-asleep sessions ending that day (sleep_asleep_unspecified), matching Apple Health's daily duration. One line under the duration states "Includes nap X · Main sleep Y" — the only nap explanation in the card. Stage rows (awake, REM, core, deep) remain main sleep only, with just "Nap not staged" below them; the bottom conclusion does not repeat the nap, score, or total. Sync provides stage totals only, not per-segment times, so do not draw or invent an overnight stage timeline.
+- The ring on the right is an Apple-style segmented ring showing the synced watch sleep score, with the number in the center; the large headline is the score label (for example, "Moderate score"), with the daily total including naps below. On days with no score, show no ring; never substitute sleep efficiency.
 - Sleep efficiency keeps one decimal place (99.7 is shown as 99.7 — never round it to 100) and appears only as small text at the card bottom; the per-item sleep-efficiency comparison stays unchanged.
-- Under the duration, add a line: "7-day average X · Y minutes less (or more)". The bottom conclusion explains the score using duration and the 7-day average, not efficiency alone; high efficiency only means almost all time in bed was spent asleep — sleeping deeply is not the same as sleeping enough.
+- Do not put a 7-day-average line near the top of the card; the 7-day comparison appears once, in the bottom conclusion. The bottom conclusion explains the score using duration and the 7-day average, not efficiency alone, without repeating the score or total already shown above; high efficiency only means almost all time in bed was spent asleep — sleeping deeply is not the same as sleeping enough.
 
 ---
 
@@ -247,7 +247,7 @@ Trend charts: one bar chart with a switchable metric, covering at least resting 
 
 ## Data Definitions (Fixed — Do Not Change)
 
-- **Main sleep:** one night can have several sleep records. Main sleep is the longest segment that ends on that morning, and its date is the morning it ends on. Naps don't count as main sleep.
+- **Main sleep and daily total:** one night can have several sleep records. Main sleep is the longest segment that ends on that morning, dated to that morning; stages and score use main sleep only. The daily sleep total additionally includes naps/unspecified-asleep sessions ending that day, stored separately as sleepNapHours and labelled as including a nap.
 - **Sleep efficiency:** calculated from stage durations, stored as the raw value, displayed to one decimal place.
 - **Stand hours:** never substitute the day's total stand minutes. Check hour by hour — any hour with stand minutes ≥ 1 counts as 1 stand hour; count the whole day this way.
 - **Blood glucose:** store the daily average, not the fasting value, and label it clearly.
