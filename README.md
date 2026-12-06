@@ -67,11 +67,14 @@
 ```text
 health-report-space/
 ├── README.md          # 就是本文件：完整搭建说明 + 核心代码
+├── README_EN.md       # 英文版：同一套搭建说明
 ├── LICENSE            # MIT 协议全文
 ├── prompts/
 │   └── build-prompt.md  # 可选：把本文件第 4–18 节单独存一份，方便复制给 Muse
 └── screenshots/       # 界面预览（全部为合成示例数据）
 ```
+
+英文版说明见 [README_EN.md](README_EN.md)，英文建造提示见 [prompts/build-prompt.md](prompts/build-prompt.md)。
 
 本包不包含任何人的真实健康数据、邮箱或账号。所有数值都从使用者自己的 Apple Health 现场读取。
 
@@ -545,4 +548,4 @@ window.addEventListener("click", tryStartMusic);
 
 ---
 
-*运动健康报告 · 开源代码包 · 2026-12-05 最终版*
+*运动健康报告 · 开源代码包 · 2026-12-06 最终版*
