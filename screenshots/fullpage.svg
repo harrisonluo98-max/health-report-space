@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="6800" viewBox="0 0 900 6800" role="img" aria-labelledby="title desc"><title id="title">运动健康报告全页界面示例</title><desc id="desc">使用合成示例数据的全页长图预览，不含真实健康记录</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="900" height="6800" rx="0" fill="#F2F5F8" stroke="none" stroke-width="2"/>
+<text x="56" y="82" font-size="46" font-weight="800" fill="#17202A" text-anchor="start">运动健康报告</text>
+<rect x="650" y="42" width="194" height="48" rx="24" fill="#E8F3FF" stroke="none" stroke-width="2"/>
+<text x="747" y="75" font-size="24" font-weight="700" fill="#075EAD" text-anchor="middle">示例数据</text>
+<text x="56" y="128" font-size="25" font-weight="500" fill="#667085" text-anchor="start">全页预览 · 合成示例数据 · 示例日</text>
+<text x="56" y="170" font-size="38" font-weight="800" fill="#17202A" text-anchor="start">汇总</text>
+<rect x="48" y="200" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="258" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">健身</text>
+<text x="84" y="318" font-size="27" font-weight="600" fill="#667085" text-anchor="start">活动能量</text>
+<text x="816" y="318" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">420 千卡</text>
+<text x="84" y="370" font-size="27" font-weight="600" fill="#667085" text-anchor="start">步数</text>
+<text x="816" y="370" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">8,600 步</text>
+<text x="84" y="422" font-size="27" font-weight="600" fill="#667085" text-anchor="start">运动 / 站立</text>
+<text x="816" y="422" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">38 分钟 / 9 小时</text>
+<rect x="48" y="488" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="546" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">心脏</text>
+<text x="84" y="606" font-size="27" font-weight="600" fill="#667085" text-anchor="start">平均心率</text>
+<text x="816" y="606" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">64 次/分</text>
+<text x="84" y="658" font-size="27" font-weight="600" fill="#667085" text-anchor="start">静息心率</text>
+<text x="816" y="658" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">54 次/分</text>
+<text x="84" y="710" font-size="27" font-weight="600" fill="#667085" text-anchor="start">心率范围</text>
+<text x="816" y="710" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">50–128</text>
+<rect x="48" y="776" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="834" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">血压</text>
+<text x="84" y="894" font-size="27" font-weight="600" fill="#667085" text-anchor="start">当天</text>
+<text x="816" y="894" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">116/74 mmHg</text>
+<text x="84" y="946" font-size="27" font-weight="600" fill="#667085" text-anchor="start">近 7 天平均</text>
+<text x="816" y="946" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">115/73 mmHg</text>
+<text x="84" y="998" font-size="27" font-weight="600" fill="#667085" text-anchor="start">结论</text>
+<text x="816" y="998" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">在理想范围内</text>
+<rect x="48" y="1064" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="1122" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">血糖</text>
+<text x="84" y="1182" font-size="27" font-weight="600" fill="#667085" text-anchor="start">当天</text>
+<text x="816" y="1182" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">无记录</text>
+<text x="84" y="1234" font-size="27" font-weight="600" fill="#667085" text-anchor="start">最近记录</text>
+<text x="816" y="1234" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">104 mg/dL · 示例日</text>
+<text x="84" y="1286" font-size="27" font-weight="600" fill="#667085" text-anchor="start">状态</text>
+<text x="816" y="1286" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">正常</text>
+<rect x="48" y="1352" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="1410" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">饮水</text>
+<text x="84" y="1470" font-size="27" font-weight="600" fill="#667085" text-anchor="start">今日饮水</text>
+<text x="816" y="1470" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">3,200 毫升</text>
+<text x="84" y="1522" font-size="27" font-weight="600" fill="#667085" text-anchor="start">目标</text>
+<text x="816" y="1522" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">4,000 毫升</text>
+<text x="84" y="1574" font-size="27" font-weight="600" fill="#667085" text-anchor="start">结论</text>
+<text x="816" y="1574" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">还差 800 毫升到目标</text>
+<rect x="48" y="1640" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="1698" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">咖啡</text>
+<text x="84" y="1758" font-size="27" font-weight="600" fill="#667085" text-anchor="start">咖啡因</text>
+<text x="816" y="1758" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">180 毫克</text>
+<text x="84" y="1810" font-size="27" font-weight="600" fill="#667085" text-anchor="start">类型</text>
+<text x="816" y="1810" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">美式（手动选择）</text>
+<text x="84" y="1862" font-size="27" font-weight="600" fill="#667085" text-anchor="start">半衰期</text>
+<text x="816" y="1862" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">约 5 小时（估算）</text>
+<rect x="48" y="1928" width="804" height="260" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="1986" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">血氧</text>
+<text x="84" y="2046" font-size="27" font-weight="600" fill="#667085" text-anchor="start">血氧饱和度</text>
+<text x="816" y="2046" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">97 %</text>
+<text x="84" y="2098" font-size="27" font-weight="600" fill="#667085" text-anchor="start">呼吸速率</text>
+<text x="816" y="2098" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">14.2 次/分</text>
+<text x="84" y="2150" font-size="27" font-weight="600" fill="#667085" text-anchor="start">结论</text>
+<text x="816" y="2150" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">血氧正常</text>
+<rect x="48" y="2216" width="804" height="430" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="2274" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">睡眠</text>
+<text x="84" y="2338" font-size="42" font-weight="800" fill="#17202A" text-anchor="start">分数高</text>
+<text x="84" y="2398" font-size="48" font-weight="800" fill="#17202A" text-anchor="start">7小时 40分</text>
+<text x="84" y="2448" font-size="26" font-weight="600" fill="#5856D6" text-anchor="start">含午睡 40分 · 夜间主睡眠 7小时 0分</text>
+<text x="816" y="2366" font-size="64" font-weight="800" fill="#5856D6" text-anchor="end">82</text>
+<text x="816" y="2412" font-size="23" font-weight="600" fill="#667085" text-anchor="end">手表睡眠质量评分</text>
+<rect x="84" y="2484" width="24" height="24" rx="6" fill="#FF6482"/>
+<text x="124" y="2508" font-size="27" font-weight="700" fill="#FF6482" text-anchor="start">清醒</text>
+<text x="816" y="2508" font-size="28" font-weight="800" fill="#17202A" text-anchor="end">8 分</text>
+<rect x="84" y="2528" width="24" height="24" rx="6" fill="#32C8DC"/>
+<text x="124" y="2552" font-size="27" font-weight="700" fill="#32C8DC" text-anchor="start">快速眼动</text>
+<text x="816" y="2552" font-size="28" font-weight="800" fill="#17202A" text-anchor="end">1小时 35分</text>
+<rect x="84" y="2572" width="24" height="24" rx="6" fill="#0A84FF"/>
+<text x="124" y="2596" font-size="27" font-weight="700" fill="#0A84FF" text-anchor="start">核心睡眠</text>
+<text x="816" y="2596" font-size="28" font-weight="800" fill="#17202A" text-anchor="end">3小时 47分</text>
+<rect x="84" y="2616" width="24" height="24" rx="6" fill="#3B2FBF"/>
+<text x="124" y="2640" font-size="27" font-weight="700" fill="#3B2FBF" text-anchor="start">深层睡眠</text>
+<text x="816" y="2640" font-size="28" font-weight="800" fill="#17202A" text-anchor="end">1小时 38分</text>
+<text x="84" y="2690" font-size="24" font-weight="500" fill="#667085" text-anchor="start">午睡未分期 · 睡眠效率 97.2%</text>
+<text x="56" y="2674" font-size="38" font-weight="800" fill="#17202A" text-anchor="start">对比分析</text>
+<rect x="48" y="2704" width="804" height="220" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="2762" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">总体结论</text>
+<text x="84" y="2822" font-size="27" font-weight="600" fill="#667085" text-anchor="start">分析指标</text>
+<text x="816" y="2822" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">18 项</text>
+<text x="84" y="2874" font-size="27" font-weight="600" fill="#667085" text-anchor="start">需要留意</text>
+<text x="816" y="2874" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">1 项</text>
+<text x="84" y="2926" font-size="27" font-weight="600" fill="#667085" text-anchor="start">其余</text>
+<text x="816" y="2926" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">正常或平稳</text>
+<rect x="48" y="2952" width="804" height="150" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="3010" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">静息心率</text>
+<text x="816" y="3010" font-size="32" font-weight="800" fill="#17202A" text-anchor="end">54</text>
+<text x="84" y="3064" font-size="25" font-weight="500" fill="#667085" text-anchor="start">近 7 天平均 55 · 正常</text>
+<rect x="48" y="3130" width="804" height="150" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="3188" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">HRV</text>
+<text x="816" y="3188" font-size="32" font-weight="800" fill="#17202A" text-anchor="end">42.0</text>
+<text x="84" y="3242" font-size="25" font-weight="500" fill="#667085" text-anchor="start">近 7 天平均 40.5 · 正常</text>
+<rect x="48" y="3308" width="804" height="150" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="3366" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">睡眠时长</text>
+<text x="816" y="3366" font-size="32" font-weight="800" fill="#17202A" text-anchor="end">7.67h</text>
+<text x="84" y="3420" font-size="25" font-weight="500" fill="#667085" text-anchor="start">近 7 天平均 7.10h · 正常</text>
+<rect x="48" y="3486" width="804" height="150" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="3544" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">步数</text>
+<text x="816" y="3544" font-size="32" font-weight="800" fill="#17202A" text-anchor="end">8,600</text>
+<text x="84" y="3598" font-size="25" font-weight="500" fill="#667085" text-anchor="start">近 7 天平均 9,200 · 正常</text>
+<text x="56" y="3684" font-size="38" font-weight="800" fill="#17202A" text-anchor="start">每日对比图</text>
+<rect x="48" y="3724" width="804" height="240" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="3776" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">静息心率</text>
+<rect x="110" y="3864.0" width="54" height="60.0" rx="10" fill="#FF2D55"/>
+<rect x="210" y="3796.5168707823045" width="54" height="127.48312921769558" rx="10" fill="#FF2D55"/>
+<rect x="310" y="3819.011247188203" width="54" height="104.98875281179704" rx="10" fill="#FF2D55"/>
+<rect x="410" y="3841.5056235941015" width="54" height="82.49437640589852" rx="10" fill="#FF2D55"/>
+<rect x="510" y="3774.022494376406" width="54" height="149.97750562359408" rx="10" fill="#FF2D55"/>
+<rect x="610" y="3819.011247188203" width="54" height="104.98875281179704" rx="10" fill="#FF2D55"/>
+<rect x="710" y="3864.0" width="54" height="60.0" rx="10" fill="#FF2D55"/>
+<line x1="84" y1="3869" x2="816" y2="3869" stroke="#98A2B3" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="48" y="3992" width="804" height="240" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="4044" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">HRV</text>
+<rect x="110" y="4132.0" width="54" height="60.0" rx="10" fill="#00A89E"/>
+<rect x="210" y="4080.5787744607915" width="54" height="111.42122553920868" rx="10" fill="#00A89E"/>
+<rect x="310" y="4106.289387230396" width="54" height="85.71061276960434" rx="10" fill="#00A89E"/>
+<rect x="410" y="4042.0128553063846" width="54" height="149.9871446936152" rx="10" fill="#00A89E"/>
+<rect x="510" y="4093.4340808455936" width="54" height="98.56591915440652" rx="10" fill="#00A89E"/>
+<rect x="610" y="4067.7234680759893" width="54" height="124.27653192401085" rx="10" fill="#00A89E"/>
+<rect x="710" y="4080.5787744607915" width="54" height="111.42122553920868" rx="10" fill="#00A89E"/>
+<line x1="84" y1="4137" x2="816" y2="4137" stroke="#98A2B3" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="48" y="4260" width="804" height="240" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="4312" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">睡眠时长</text>
+<rect x="110" y="4367.880085653105" width="54" height="92.11991434689507" rx="10" fill="#5856D6"/>
+<rect x="210" y="4400.0" width="54" height="60.0" rx="10" fill="#5856D6"/>
+<rect x="310" y="4342.184154175588" width="54" height="117.81584582441116" rx="10" fill="#5856D6"/>
+<rect x="410" y="4380.728051391863" width="54" height="79.27194860813702" rx="10" fill="#5856D6"/>
+<rect x="510" y="4310.064239828694" width="54" height="149.9357601713062" rx="10" fill="#5856D6"/>
+<rect x="610" y="4355.032119914347" width="54" height="104.9678800856531" rx="10" fill="#5856D6"/>
+<rect x="710" y="4322.912205567452" width="54" height="137.08779443254818" rx="10" fill="#5856D6"/>
+<line x1="84" y1="4405" x2="816" y2="4405" stroke="#98A2B3" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="48" y="4528" width="804" height="240" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="4580" font-size="30" font-weight="800" fill="#17202A" text-anchor="start">步行心率</text>
+<rect x="110" y="4668.0" width="54" height="60.0" rx="10" fill="#F97316"/>
+<rect x="210" y="4608.009998333611" width="54" height="119.99000166638893" rx="10" fill="#F97316"/>
+<rect x="310" y="4638.004999166806" width="54" height="89.99500083319447" rx="10" fill="#F97316"/>
+<rect x="410" y="4578.014997500417" width="54" height="149.9850024995834" rx="10" fill="#F97316"/>
+<rect x="510" y="4653.002499583403" width="54" height="74.99750041659723" rx="10" fill="#F97316"/>
+<rect x="610" y="4623.0074987502085" width="54" height="104.9925012497917" rx="10" fill="#F97316"/>
+<rect x="710" y="4638.004999166806" width="54" height="89.99500083319447" rx="10" fill="#F97316"/>
+<line x1="84" y1="4673" x2="816" y2="4673" stroke="#98A2B3" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="56" y="4816" font-size="38" font-weight="800" fill="#17202A" text-anchor="start">详细日报</text>
+<rect x="48" y="4856" width="804" height="320" rx="28" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="4914" font-size="34" font-weight="800" fill="#17202A" text-anchor="start">示例日日报</text>
+<text x="84" y="4974" font-size="27" font-weight="600" fill="#667085" text-anchor="start">结论</text>
+<text x="816" y="4974" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">没有需要特别关注的问题</text>
+<text x="84" y="5026" font-size="27" font-weight="600" fill="#667085" text-anchor="start">静息心率 / HRV</text>
+<text x="816" y="5026" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">54 次/分 / 42.0 毫秒</text>
+<text x="84" y="5078" font-size="27" font-weight="600" fill="#667085" text-anchor="start">睡眠</text>
+<text x="816" y="5078" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">7小时 40分（含午睡）</text>
+<text x="84" y="5130" font-size="27" font-weight="600" fill="#667085" text-anchor="start">步数 / 饮水</text>
+<text x="816" y="5130" font-size="30" font-weight="800" fill="#17202A" text-anchor="end">8,600 步 / 3,200 毫升</text>
+<text x="56" y="5224" font-size="38" font-weight="800" fill="#17202A" text-anchor="start">历史报告</text>
+<rect x="48" y="5264" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5319" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 1</text>
+<text x="420" y="5319" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">6.50h</text>
+<text x="816" y="5319" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">7,000 步</text>
+<rect x="48" y="5366" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5421" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 2</text>
+<text x="420" y="5421" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">6.80h</text>
+<text x="816" y="5421" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">7,350 步</text>
+<rect x="48" y="5468" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5523" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 3</text>
+<text x="420" y="5523" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.10h</text>
+<text x="816" y="5523" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">7,700 步</text>
+<rect x="48" y="5570" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5625" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 4</text>
+<text x="420" y="5625" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.40h</text>
+<text x="816" y="5625" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">8,050 步</text>
+<rect x="48" y="5672" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5727" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 5</text>
+<text x="420" y="5727" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.70h</text>
+<text x="816" y="5727" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">8,400 步</text>
+<rect x="48" y="5774" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5829" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 6</text>
+<text x="420" y="5829" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">6.50h</text>
+<text x="816" y="5829" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">8,750 步</text>
+<rect x="48" y="5876" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="5931" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 7</text>
+<text x="420" y="5931" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">6.80h</text>
+<text x="816" y="5931" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">9,100 步</text>
+<rect x="48" y="5978" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6033" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 8</text>
+<text x="420" y="6033" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.10h</text>
+<text x="816" y="6033" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">9,450 步</text>
+<rect x="48" y="6080" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6135" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 9</text>
+<text x="420" y="6135" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.40h</text>
+<text x="816" y="6135" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">9,800 步</text>
+<rect x="48" y="6182" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6237" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 10</text>
+<text x="420" y="6237" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.70h</text>
+<text x="816" y="6237" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">10,150 步</text>
+<rect x="48" y="6284" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6339" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 11</text>
+<text x="420" y="6339" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">6.50h</text>
+<text x="816" y="6339" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">10,500 步</text>
+<rect x="48" y="6386" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6441" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 12</text>
+<text x="420" y="6441" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">6.80h</text>
+<text x="816" y="6441" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">10,850 步</text>
+<rect x="48" y="6488" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6543" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 13</text>
+<text x="420" y="6543" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.10h</text>
+<text x="816" y="6543" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">11,200 步</text>
+<rect x="48" y="6590" width="804" height="86" rx="18" fill="#fff" stroke="#E3E8EF" stroke-width="2"/>
+<text x="84" y="6645" font-size="27" font-weight="700" fill="#17202A" text-anchor="start">示例日 14</text>
+<text x="420" y="6645" font-size="27" font-weight="600" fill="#17202A" text-anchor="middle">7.40h</text>
+<text x="816" y="6645" font-size="27" font-weight="600" fill="#17202A" text-anchor="end">11,550 步</text>
+<text x="450" y="6742" font-size="25" font-weight="500" fill="#667085" text-anchor="middle">合成示例数据 · 不含真实健康记录</text>
+</svg>
