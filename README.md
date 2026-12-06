@@ -58,6 +58,8 @@
 | **每日对比图（示例数据）** | **详细日报（示例数据）** |
 | ![运动健康报告每日对比图界面，示例数据](screenshots/charts.svg) | ![运动健康报告详细日报界面，示例数据](screenshots/daily-report.svg) |
 
+全页长图预览（合成示例数据）：[screenshots/fullpage.svg](screenshots/fullpage.svg)
+
 ---
 
 ## 仓库结构建议
