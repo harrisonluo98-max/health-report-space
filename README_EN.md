@@ -58,6 +58,8 @@ All images below use synthetic demo data and contain no one's real health record
 | **Daily comparison charts (demo data)** | **Detailed daily report (demo data)** |
 | ![Health Report daily comparison charts interface, demo data](screenshots/charts.svg) | ![Health Report detailed daily report interface, demo data](screenshots/daily-report.svg) |
 
+Full-page preview (synthetic demo data): [screenshots/fullpage.svg](screenshots/fullpage.svg)
+
 ---
 
 ## Suggested Repository Structure
